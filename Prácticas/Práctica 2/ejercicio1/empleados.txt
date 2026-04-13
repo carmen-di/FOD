@@ -1,0 +1,4 @@
+1 100 Juan
+1 200 Juan
+2 50 Ana
+3 300 Luis

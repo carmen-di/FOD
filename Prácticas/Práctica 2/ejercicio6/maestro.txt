@@ -1,0 +1,10 @@
+1 1 10 5 100 10 Alfa
+LaPlata
+1 2 20 8 200 20 Delta
+LaPlata
+2 1 15 6 150 15 Alfa
+Berisso
+2 2 25 9 250 25 Delta
+Berisso
+3 1 12 4 120 12 Alfa
+Ensenada

@@ -1,0 +1,3 @@
+1000 1500 BuenosAires
+800 1200 Cordoba
+500 700 Mendoza

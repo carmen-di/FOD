@@ -1,0 +1,8 @@
+1 50 10 1500.50 Galletitas integra
+Alto contenido de fibra
+2 15 20 850.00 Yogur
+Estilo griego
+3 100 30 420.75 Pasta de mani
+Apto celiaco
+4 20 50 100.00 Caramelos sugus
+Variedad de sabores

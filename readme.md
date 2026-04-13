@@ -1,2 +1,2 @@
-# Fundamentos-de-Organización-de-Datos
-Contenido relacionado a la cátedra de Fundamentos de Organización de Datos
+## Fundamentos-de-Organización-de-Datos
+Repositorio con ejercicios y prácticas de la materia **Fundamentos de Organización de Datos**, correspondiente al tercer semestre de la carrera Licenciatura en Informática en la Facultad de Informática de la UNLP.

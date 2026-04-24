@@ -1,0 +1,18 @@
+111 2024 1 9 100 Maria
+Perez
+111 2024 1 8 200 Maria
+Perez
+111 2024 2 7 800 Maria
+Perez
+111 2025 1 6 0 Maria
+Perez
+111 2025 4 5 500 Joaquin
+Ferrero
+112 2024 2 4 100 Sofia
+Alvarez
+112 2024 2 3 200 Sofia
+Alvarez
+112 2024 7 2 0 Belen
+Domian
+113 2025 1 1 0 Joaquin
+Ferrero

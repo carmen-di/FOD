@@ -1,0 +1,10 @@
+1 Buenos Aires
+10 100 80 5 120 90 La Plata
+1 Buenos Aires
+11 50 30 0 40 20 Ensenada
+2 Cordoba
+20 200 150 10 180 140 Cordoba Capital
+2 Cordoba
+21 40 20 8 30 15 Villa Carlos Paz
+3 Santa Fe
+30 60 40 3 50 35 Rosario

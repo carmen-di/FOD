@@ -1,0 +1,4 @@
+4 100 20 15 Cif crema
+1 150 50 20 Detergente
+3 400 30 10 Limpiavidrios
+2 200 60 50 Antigrasa

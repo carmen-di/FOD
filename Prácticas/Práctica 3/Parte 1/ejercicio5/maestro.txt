@@ -1,0 +1,15 @@
+101 50 1500.50 Remera de Algodon Premium
+Remera
+Blanco, Negro, Azul
+102 20 4500.00 Jean Slim Fit Hombre
+Pantalon
+Azul Localizado
+103 15 8900.99 Campera de Abrigo Impermeable
+Abrigo
+Rojo y Gris
+104 100 550.00 Pack de Medias Invisibles
+Accesorio
+Blanco, Gris, Negro
+105 10 12500.00 Zapatillas Urbanas
+Calzado
+Negro Total
